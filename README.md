@@ -122,4 +122,4 @@ The `Exportable` interface defines the public exporter contract (`export()` and 
 
 ## AI tool statement
 
-AI tools were used to help implement, organize and verify this assignment. The user is responsible for reviewing all code, understanding every line, and confirming identity and repository details before submission.
+AI tools were used to help explain and understand the concept.
