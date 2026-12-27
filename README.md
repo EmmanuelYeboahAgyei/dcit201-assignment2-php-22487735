@@ -1,5 +1,3 @@
-# dcit201-assignment2-php-22487735
-
 **Full name:** Emmanuel Yeboah Agyei  
 **Student ID:** 22487735  
 **Public repository:** https://github.com/EmmanuelYeboahAgyei/dcit201-assignment2-php-22487735.git
